@@ -1,0 +1,17 @@
+datasets
+pandas
+pyarrow
+beautifulsoup4
+lxml
+torch
+sentence-transformers
+faiss-cpu
+chromadb
+scikit-learn
+scipy
+joblib
+bm25s
+PyStemmer
+ranx
+matplotlib
+psutil

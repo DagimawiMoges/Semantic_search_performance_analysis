@@ -1,0 +1,5 @@
+model,dim,n_chunks,encode_seconds,chunks_per_sec
+qwen06,1024,249939,6488.27,38.52
+gemma,768,249939,4006.55,62.38
+voyage,2048,249939,2803.0,89.17
+qwen4b,2560,249939,5295.8,47.2
